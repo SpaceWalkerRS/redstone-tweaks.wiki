@@ -2,3 +2,5 @@
 * [Bug Fixes](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Bug-Fixes)
 * [Activator Rail](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Activator-Rail)
 * [Bamboo](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Bamboo)
+* [Barrier](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Barrier)
+* [Bubble Column](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Bubble-Column)
