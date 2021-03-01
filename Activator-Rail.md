@@ -20,9 +20,7 @@ When enabled, the block is "lazy" on the falling edge. Whenever it is ticked and
 
 The maximum distance power can flow through activator rails.
 
-## quasiConnectivity
-
-A list of all directions in which quasi-connectivity for this block is enabled. If quasi-connectivity is enabled in a direction then the block checks for power to its neighbor in that direction.
+## [quasiConnectivity](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/quasiConnectivity)
 
 ## randomizeQuasiConnectivity
 
