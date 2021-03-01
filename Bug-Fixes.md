@@ -1,7 +1,5 @@
 [back](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Tweaks)
 
-These are all the settings in the Bug Fixes settings pack.
-
 ## MC-54711
 
 A hacky fix for the [chain bug](https://bugs.mojang.com/browse/MC-54711). This patch aims to only fix behavior in quick off-pulses in repeaters and comparators.
