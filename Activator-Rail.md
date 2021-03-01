@@ -1,7 +1,5 @@
 [back](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Tweaks)
 
-These are all the settings in the Activator Rail settings pack.
-
 ## delayRisingEdge
 
 Delay in ticks before powering on.
