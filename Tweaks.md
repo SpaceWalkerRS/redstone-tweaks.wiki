@@ -1,1 +1,1 @@
-d
+[Global](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Global)
