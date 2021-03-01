@@ -4,7 +4,7 @@
 * [Bamboo](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Bamboo)
 * [Barrier](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Barrier)
 * [Bubble Column](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Bubble-Column)
-* [CommandBlock](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/CommandBlock)
+* [Command Block](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Command-Block)
 * [Comparator](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Comparator)
 * [Composter](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Composter)
 * [Coral](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Coral)
