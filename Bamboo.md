@@ -2,7 +2,7 @@
 
 ## delay
 
-Delay in ticks before breaking after the support block has been removed.
+Delay in ticks before breaking.
 
 ## tickPriority
 
