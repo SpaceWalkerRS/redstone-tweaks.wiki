@@ -4,3 +4,5 @@
 * [Bamboo](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Bamboo)
 * [Barrier](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Barrier)
 * [Bubble Column](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Bubble-Column)
+* [Barrier](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Barrier)
+* [Barrier](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Barrier)
