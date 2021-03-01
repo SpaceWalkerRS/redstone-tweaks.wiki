@@ -20,6 +20,6 @@ The tick priority of ticks scheduled on the rising edge.
 
 The tick priority of ticks scheduled on the falling edge.
 
-## Weight
+## weight
 
 The number of entities needed for the pressure plate to emit maximum power.
