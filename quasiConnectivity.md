@@ -3,3 +3,4 @@ A list of all directions in which quasi-connectivity for this block is enabled. 
 ### List of settings packs that have a `quasiConnectivity` setting
 
 * [Activator Rail](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Activator-Rail)
+* [Command Block](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Command-Block)
