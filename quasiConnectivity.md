@@ -4,3 +4,5 @@ List of settings packs that have a `quasiConnectivity` setting:
 
 * [Activator Rail](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Activator-Rail)
 * [Command Block](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Command-Block)
+* [Dispenser](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Dispenser)
+* [Dropper](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Dropper)
