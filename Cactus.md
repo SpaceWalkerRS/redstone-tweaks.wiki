@@ -3,3 +3,7 @@
 ## delay
 
 Delay in ticks before breaking.
+
+## tickPriority
+
+The tick priority of any ticks scheduled by this block.
