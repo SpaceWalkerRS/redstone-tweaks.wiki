@@ -1,7 +1,5 @@
 [back](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/Tweaks)
 
-These are all the settings in the Global settings pack.
-
 ## blockUpdateOrder
 
 The default order in which the world dispatches block updates when a block is changed. These 'default' block updates are emitted when a block is placed or broken, as well as after some block state changes. Some blocks have their own block update order. This is mainly the case for redstone components. Some blocks, like redstone wire, use only their own block update order and do not use the default block update order at all, while other blocks, like the redstone torch, use their own update order on top of the default block update order. 
