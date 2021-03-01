@@ -24,9 +24,7 @@ When enabled, the block is "lazy" on the rising edge. Whenever it is ticked and 
 
 When enabled, the block is "lazy" on the falling edge. Whenever it is ticked and it is powered, it will power off without checking for received power.
 
-## quasiConnectivity
-
-A list of all directions in which quasi-connectivity for this block is enabled. If quasi-connectivity is enabled in a direction then the block checks for power to its neighbor in that direction.
+## [quasiConnectivity](https://github.com/SpaceWalkerRS/redstone-tweaks/wiki/quasiConnectivity)
 
 ## randomizeQuasiConnectivity
 
